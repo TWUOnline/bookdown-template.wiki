@@ -49,7 +49,7 @@ A course learning outcome is a statement of what a learner in your course will k
 
 | TWU Outcome | Course Outcome | Evidence of Learning |
 |  ---  |  ---  |  ---  |
-| Knowledge and its Application | [Separate each outcome with this wee little code: <br>] |       |
+| Knowledge and its Application | [Separate each outcome with this wee little code: `<br>`] |       |
 | Cognitive Complexity |       |       |
 | Aesthetic Expression and Interpretation |       |       |
 | Inter- and Intra-Personal Wellness |       |       |
