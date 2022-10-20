@@ -76,7 +76,7 @@ The next step is to consider how learners will demonstrate their ability relativ
 Consider how each learner's performance will be transformed into a component of their final grade by determining 3-4 summative assessment activities. Each activity will be composed of tasks which require learners to demonstrate their competency in one or more of the priority learning outcomes in alignment with the proficiency indicators determined in the previous step. A summative assessment does not have to be an exam, but can instead be a portfolio, a website, a video, a conversation, a research paper, a performance, an installation, a plan, an application. 
 
 
-|Course Outcome | Formative Activity | Summative Activity | Feedback Source (instructor, peers, self) |
+|Course Outcome | Formative Activity (1/row)| Summative Activity (1/row) | Feedback Source (instructor, peers, self) |
 |  ---  |  ---  |  ---  |  ---  |
 |       |       |       |       |
 |       |       |       |       |
