@@ -98,7 +98,7 @@ Finally, determine the sequence of the course by aligning each outcome and its a
 
 | Units & Topics | Learning Outcomes | Formative Learning Activities | Summative Assessments |
 |  ---  |  ---  |  ---  |  ---  |
-|       |       |       |       |
+|   [Unit 1](https://github.com/TWUOnline/bookdown-template/wiki/Unit-1)    |       |       |       |
 |       |       |       |       |
 |       |       |       |       |
 |       |       |       |       |
